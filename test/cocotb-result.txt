@@ -1,0 +1,14 @@
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0
+     0.00ns INFO     cocotb.initialize                  Running on Icarus Verilog version 12.0 (stable)
+  1331.00ns INFO     cocotb.tb_protocol_cocotb          UART 8N1 decoded 0xA6; 40 samples; 4 clocks/bit
+  3041.00ns INFO     cocotb.tb_protocol_cocotb          SPI mode 0 decoded 0x96; 8 rising edges; CS held through reload
+  8761.00ns INFO     cocotb.tb_protocol_cocotb          I2C wire bytes ['0xA0', '0xA6']; sampled ACK bits [0, 0]; START/STOP 1/1
+ 14522.00ns INFO     cocotb.tb_protocol_cocotb          Data NACK: wire bytes A0 73, ACK bits [0, 1], queued E2 not transmitted, STOP seen
+ 17723.00ns INFO     cocotb.tb_protocol_cocotb          Address NACK: wire byte A4, ACK bit [1], queued E2 not transmitted, STOP seen
+ 25004.00ns INFO     cocotb.tb_protocol_cocotb          Seed 20261223 UART receiver: 00 ff 23 34 33 3c, clock divisor 3
+ 52704.00ns INFO     cocotb.tb_protocol_cocotb          Seed 20261223 SPI MOSI decoded: 00 ff 55 8c 0e; slave MISO sampled: ff 00 ae 17 99; 40 edges, one CS interval
+ 68704.00ns INFO     cocotb.tb_protocol_cocotb          Seed 20261223 I2C wire bytes: a0 00 ff 26 fb 10; ACK bits [0, 0, 0, 0, 0, 0]; START/STOP 1/1
+ 70515.00ns INFO     cocotb.tb_protocol_cocotb          UART 8N1 decoded 0xA6; 40 samples; 4 clocks/bit
+ 70515.00ns INFO     cocotb.tb_protocol_cocotb          Illegal opcode: released OE, blocked fall-through, reset rejected stale word, clean UART reload
+                                                        ** TESTS=5 PASS=5 FAIL=0 SKIP=0                                                     70515.00           0.47     150355.04  **
+COCOTB RESULT 5 passed

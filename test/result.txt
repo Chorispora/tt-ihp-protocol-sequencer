@@ -1,0 +1,10 @@
+PASS reset, incomplete instruction write and unwritten slot
+PASS command strobe and sequential memory writes
+PASS OUT, DIR, exact WAIT and sampled pin readback
+PASS busy rejection, safe abort, and reset invalidates memory
+PASS out-of-bounds and illegal opcode fail safe
+PASS actual UART TX 8N1 0xA6 at four clocks per bit
+PASS actual SPI mode 0 TX 0x96 with behavioral receiver
+PASS I2C open-drain START and STOP transitions
+RESULT scenarios=8 assertions=577
+tb_protocol_v0.sv:177: $finish called at 5976000 (1ps)

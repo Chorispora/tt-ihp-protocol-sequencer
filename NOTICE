@@ -1,0 +1,10 @@
+Programmable Protocol Sequencer v0
+SPDX-License-Identifier: Apache-2.0
+
+This independent prototype adapts the publicly available Tiny Tapeout IHP
+Verilog project scaffold and configuration:
+  https://github.com/TinyTapeout/ttihp-verilog-template
+  Revision: 3b87b05b738e62103995470f655c4d218d6407fb
+
+The upstream Apache-2.0 license is preserved in LICENSE. New sequencer,
+toolchain, verification source, and documentation use the same license.

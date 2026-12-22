@@ -1,0 +1,15 @@
+# TX=uio[0]; safe initial idle before output enable.
+OUT 1
+DIR 1
+SET_TICK 4
+OUT_TICK 0 # start
+OUT_TICK 0 # data bit 0
+OUT_TICK 1 # data bit 1
+OUT_TICK 1 # data bit 2
+OUT_TICK 0 # data bit 3
+OUT_TICK 0 # data bit 4
+OUT_TICK 1 # data bit 5
+OUT_TICK 0 # data bit 6
+OUT_TICK 1 # data bit 7
+OUT_TICK 1 # stop
+HALT

@@ -1,0 +1,38 @@
+project:
+  title: "Programmable Protocol Sequencer"
+  author: "Chorispora"
+  discord: ""
+  description: "A host-loadable timed digital pin sequencer prototype"
+  language: "Verilog"
+  clock_hz: 50000000
+  tiles: "8x4"
+  top_module: "tt_um_chorispora_protocol_v0"
+  source_files:
+    - "project.v"
+
+pinout:
+  ui[0]: "Host data 0"
+  ui[1]: "Host data 1"
+  ui[2]: "Host data 2"
+  ui[3]: "Host data 3"
+  ui[4]: "Host command 0"
+  ui[5]: "Host command 1"
+  ui[6]: "Host command 2"
+  ui[7]: "Host strobe"
+  uo[0]: "Sample data 0"
+  uo[1]: "Sample data 1"
+  uo[2]: "Sample data 2"
+  uo[3]: "Sample data 3"
+  uo[4]: "Fault"
+  uo[5]: "Done"
+  uo[6]: "Busy"
+  uo[7]: "Host acknowledge"
+  uio[0]: "Protocol GPIO 0"
+  uio[1]: "Protocol GPIO 1"
+  uio[2]: "Protocol GPIO 2"
+  uio[3]: "Protocol GPIO 3"
+  uio[4]: "Protocol GPIO 4"
+  uio[5]: "Protocol GPIO 5"
+  uio[6]: "Protocol GPIO 6"
+  uio[7]: "Protocol GPIO 7"
+yaml_version: 6
